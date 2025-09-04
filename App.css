@@ -1,0 +1,20 @@
+button{
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  padding: 10px;
+  margin: 10px;
+  background-color: blue;
+  color: #fff;
+}
+
+button:hover{
+  background-color: #fff;
+  color: blue;
+}
+body{
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  
+}
